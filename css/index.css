@@ -1,0 +1,270 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ffff;
+}
+html{
+    font-size: 16px;
+    font-family: "Open Sans",;
+}
+image,video{
+ object-fit: cover;
+}
+li{
+    list-style-type: none;
+}
+li,a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    font-size: 20px;
+}
+li,a:hover{
+    color: #fff;
+}
+
+.navigation{
+    width: 100%;
+    background-color: #11100E;
+    color: #ffff;
+    justify-content: center;
+    align-items: center;
+}
+.mainnav{
+    width: 500px;
+    justify-content: center;
+    align-items: center;
+   
+}
+.homenav{
+    width: 100%;
+    background-color: #ffa800;
+    color: #ffff;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+}
+.World{
+    background-image: url(../image/resources/home_slider_1.jpg);
+    height: 90vh;
+    width: 100%;
+    background-position: center;
+    text-align: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  
+}
+.menubar{
+    padding-left: 200px;
+}
+.More{
+    background-color: #11100e67;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.coin{
+ width: 100%;
+  
+}
+.Bitcoin{
+    width: 100%;
+}
+.orange{
+    border: none;
+    padding: 15px 30px;
+    background-color: #ffa800;
+    color: #ffff    ;
+}
+.orange:hover{
+    color: #ffa800;
+    background-color: #ffffff;
+}
+.Currency{
+    background-image: url(../image/resources/news_3.jpg);
+    height: 90vh;
+    width: 100%;
+    background-position: center;
+    text-align: center;
+    background-size: cover;
+  
+    
+   
+
+} 
+.footer1{
+    background-color: #15191F;
+    color: #ffffff;
+}
+.footer2{
+    background-color:  #0d1016;
+    color: #ffffff;
+}
+.sell{
+    margin-top: 100px;
+}
+.exchange{
+    text-align: center;
+  /* background-color: #F5F9FA; */
+}
+.crypto{
+    background-color: #F5F9FA;
+}
+.maindiv{
+    background-color: #F5F9FA;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 100px;
+}
+.trading{
+    text-align: center;
+}
+.mainbtn{
+
+    border: none;
+    background-color:#FAB700;
+    color: #F5F9FA;
+    padding: 10px 30px;
+}
+.mainbtn:hover{
+    background-color: #F9F9FF;
+    color: #FAB700;
+}
+.new{
+    font-size: 30px;
+}
+.contact{
+    color:gray;
+}
+@media(min-width:768px) {
+    .menubar{
+        padding-left: 500px;
+    }
+    .coin{
+        width: 60%;
+         
+       }
+       .Currency{
+          display: flex;
+    justify-content: center;
+    align-content: center;
+  
+
+   
+        padding-left:150px;
+       }
+         .usd{
+        border: 1px solid white;
+        padding: 0px 50px;
+   
+      line-height: 2;
+    }
+    .usd:hover{
+        border:2px solid #FAB700 ;
+    }
+    .btc{
+        padding-bottom: 100px;
+    }
+    .exchange{
+        padding: 100px;
+    }
+    .crypto {
+  position: relative;
+  height: 100%;
+  padding: 30px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.crypto::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg,#ffaa00c3 ); /* Gradient color */
+  transform: scaleY(0);
+  transform-origin: bottom center;
+  transition: transform 0.5s ease;
+  z-index: -1;
+}
+
+.crypto:hover::before {
+  transform: scaleY(1);
+}
+
+.crypto figure {
+  position: relative;
+  z-index: 2;
+}
+
+.crypto h3 {
+  color: #333;
+  transition: color 0.3s ease;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.crypto p {
+  color: #666;
+  transition: color 0.3s ease;
+}
+
+.crypto:hover h3,
+.crypto:hover p {
+  color:#fff;
+
+}
+
+.crypto img {
+  transition: all 0.3s ease;
+}
+
+.crypto:hover img {
+  filter: brightness(0) invert(1); 
+}
+.footer2{
+    padding: 80px;
+}
+.trading{
+    padding: 80px;
+}
+.bit{
+    padding: 100px;
+}
+.footer1{
+    padding: 100px;
+}
+    
+}
+@media(min-width:992px){
+    .new{
+        font-size: 56px;
+    
+    
+    }
+    .Donec{
+        width:58%;
+   
+    }
+    .Take{
+       
+        padding-top: 200px;
+    }
+  
+}
